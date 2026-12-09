@@ -1,0 +1,13 @@
+norm+1 vecs 232 norm-1 vecs 36
+integral unitary matrices found 2336
+all 2336 distinct generators lie in closure: True
+|G_4| (mod scalars) = 12288
+|G_2| (mod scalars) = 48
+|Z(G_2)| = 2
+order distribution of G_2: [(1, 1), (2, 19), (3, 8), (4, 12), (6, 8)]
+|K_4| = 512
+|F| = |<x^2 : x in K_4>| = 8
+F maps to identity mod 2: True
+|G_4/F| = 1536
+order distribution of G_4/F: [(1, 1), (2, 159), (3, 128), (4, 480), (6, 384), (8, 384)]
+|K_4/F| = 64

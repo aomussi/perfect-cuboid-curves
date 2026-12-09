@@ -1,0 +1,5 @@
+v=1:0,1:0,1:0                  d=1  [PSL2(Z):Γ]=24  N=2  cusps=6  e2=0  e3=0  genus=0
+v=1:0,0:0,0:0                  d=1  [PSL2(Z):Γ]=48  N=4  cusps=8  e2=0  e3=0  genus=1
+v=1:1,1:0,1:0                  d=2  [PSL2(Z):Γ]=48  N=4  cusps=4  e2=8  e3=0  genus=1
+v=2:0,1:0,1:0                  d=4  [PSL2(Z):Γ]=192  N=16  cusps=8  e2=16  e3=0  genus=9
+v=2:1,1:0,1:0                  d=5  [PSL2(Z):Γ]=288  N=24  cusps=24  e2=0  e3=0  genus=13

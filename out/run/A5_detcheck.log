@@ -1,0 +1,5 @@
+F v=1:0,1:0,1:0            line stabiliser mod 4:    2  normalised det +-i: 0
+F v=1:0,0:0,0:0            line stabiliser mod 4:    1  normalised det +-i: 0
+F v=1:1,1:0,1:0            line stabiliser mod 4:    4  normalised det +-i: 0
+F v=2:0,1:0,1:0            line stabiliser mod 4:    4  normalised det +-i: 0
+F v=2:1,1:0,1:0            line stabiliser mod 4:    2  normalised det +-i: 0

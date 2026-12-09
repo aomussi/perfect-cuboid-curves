@@ -1,0 +1,11 @@
+Python 3.14.7
+A1_g4 exit=0 time=7s
+A2_checks exit=0 time=0s
+A3_cusp exit=0 time=0s
+A4_mirrors_GammaP exit=0 time=0s
+A4_mirrors_Lambda exit=0 time=3s
+A4_detcheck exit=0 time=0s
+A5_geod exit=0 time=167s
+A5_detcheck exit=0 time=0s
+A5_sweep exit=0 time=1264s
+A5_crossing exit=0 time=0s

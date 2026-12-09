@@ -1,0 +1,7 @@
+type-B search vectors: 1984
+d= 2 genus=1      non-orthogonal crossing found=False: 16
+d= 4 genus=9      non-orthogonal crossing found=True: 17
+d= 5 genus=(N>16) non-orthogonal crossing found=True: 26
+d= 8 genus=(N>16) non-orthogonal crossing found=True: 8
+d= 9 genus=(N>16) non-orthogonal crossing found=True: 12
+d=10 genus=(N>16) non-orthogonal crossing found=True: 3

@@ -1,0 +1,5 @@
+controls: S111 in K4 True  R_e1 in K4 True  S_e1 in K4 (expect False) False
+Gram of new basis: [[(0, 0), (0, 0), (1, 0)], [(0, 0), (1, 0), (0, 0)], [(1, 0), (0, 0), (0, 0)]]
+C3 |image of cusp stabiliser in G2/Z| = 4  -> cusps of Gamma_P = 6
+C3 Gamma_P: smallest proj. vectors [(-2, 0), (0, -2), (0, 2), (2, 0)], covol(Lambda_z)=4, tau=2, k=4, |R|=4, boundary self-int = -k/|R| = -1.0
+C3 Lambda (control: expect -2): smallest proj. vectors [(-2, -2), (-2, 2), (2, -2), (2, 2)], covol(Lambda_z)=8, tau=4, k=4, |R|=2, boundary self-int = -k/|R| = -2.0

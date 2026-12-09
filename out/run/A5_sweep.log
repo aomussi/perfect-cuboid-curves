@@ -1,0 +1,95 @@
+94 candidate vectors
+d=  2 v=((-2, -1), (-2, -1), (-2, -2))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+setup fail ((-2, -1), (-1, -2), (-2, -2)) cannot unpack non-iterable NoneType object
+d=  2 v=((-2, -1), (-1, -1), (-2, -1))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  2 v=((-2, -1), (-1, -1), (-1, -2))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  2 v=((-2, -1), (-1, 0), (-2, 0))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  2 v=((-2, -1), (0, -1), (-2, 0))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  2 v=((-1, -2), (-1, -2), (-2, -2))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  2 v=((-1, -2), (-1, -1), (-2, -1))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  2 v=((-1, -2), (-1, -1), (-1, -2))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  2 v=((-1, -2), (-1, 0), (-2, 0))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  2 v=((-1, -1), (-1, 0), (-1, 0))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  2 v=((-1, -1), (-1, 0), (0, -1))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  2 v=((-1, -1), (0, -1), (-1, 0))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  2 v=((-1, -1), (0, -1), (0, -1))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  2 v=((-1, 0), (-1, 0), (0, 0))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  2 v=((-1, 0), (0, -1), (0, 0))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  2 v=((0, -1), (0, -1), (0, 0))  index=48 N=4 cusps=4 e2=8 e3=0 genus=1  <-- N<=16
+d=  4 v=((-2, -2), (-1, 0), (-2, -1))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  4 v=((-2, -2), (-1, 0), (-1, -2))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  4 v=((-2, -2), (0, -1), (-2, -1))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  4 v=((-2, -2), (0, -1), (-1, -2))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+setup fail ((-2, -1), (-2, 0), (-2, -1)) cannot unpack non-iterable NoneType object
+d=  4 v=((-2, -1), (-2, 0), (-1, -2))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  4 v=((-2, -1), (-1, 0), (-1, -1))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  4 v=((-2, -1), (0, -1), (-1, -1))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  4 v=((-2, -1), (0, 0), (-1, 0))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  4 v=((-2, -1), (0, 0), (0, -1))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  4 v=((-2, 0), (-1, -2), (-2, -1))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+setup fail ((-2, 0), (-1, -2), (-1, -2)) cannot unpack non-iterable NoneType object
+d=  4 v=((-2, 0), (-1, 0), (-1, 0))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  4 v=((-2, 0), (-1, 0), (0, -1))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  4 v=((-2, 0), (0, -1), (-1, 0))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  4 v=((-2, 0), (0, -1), (0, -1))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  4 v=((-1, -2), (-1, 0), (-1, -1))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  4 v=((-1, -2), (0, 0), (-1, 0))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  4 v=((-1, -2), (0, 0), (0, -1))  index=192 N=16 cusps=8 e2=16 e3=0 genus=9  <-- N<=16
+d=  5 v=((-2, -2), (-2, -1), (-2, -2))  index>192 (N>16) excluded  [13s]
+d=  5 v=((-2, -2), (-1, -2), (-2, -2))  index>192 (N>16) excluded  [13s]
+d=  5 v=((-2, -2), (-1, -1), (-2, -1))  index>192 (N>16) excluded  [13s]
+d=  5 v=((-2, -2), (-1, -1), (-1, -2))  index>192 (N>16) excluded  [13s]
+d=  5 v=((-2, -2), (-1, 0), (-2, 0))  index>192 (N>16) excluded  [13s]
+d=  5 v=((-2, -2), (0, -1), (-2, 0))  index>192 (N>16) excluded  [13s]
+d=  5 v=((-2, -1), (-2, -1), (-2, 1))  index>192 (N>16) excluded  [13s]
+d=  5 v=((-2, -1), (-2, -1), (-1, -2))  index>192 (N>16) excluded  [13s]
+d=  5 v=((-2, -1), (-2, 0), (-2, 0))  index>192 (N>16) excluded  [13s]
+d=  5 v=((-2, -1), (-1, -2), (-2, -1))  index>192 (N>16) excluded  [13s]
+d=  5 v=((-2, -1), (-1, -2), (-1, -2))  index>192 (N>16) excluded  [13s]
+d=  5 v=((-2, -1), (-1, -1), (-1, -1))  index>192 (N>16) excluded  [13s]
+d=  5 v=((-2, -1), (-1, 0), (-1, 0))  index>192 (N>16) excluded  [13s]
+d=  5 v=((-2, -1), (-1, 0), (0, -1))  index>192 (N>16) excluded  [14s]
+d=  5 v=((-2, -1), (0, -1), (-1, 0))  index>192 (N>16) excluded  [14s]
+d=  5 v=((-2, -1), (0, -1), (0, -1))  index>192 (N>16) excluded  [14s]
+d=  5 v=((-2, 0), (-1, -2), (-2, 0))  index>192 (N>16) excluded  [14s]
+d=  5 v=((-2, 0), (-1, -1), (-1, 0))  index>192 (N>16) excluded  [14s]
+d=  5 v=((-2, 0), (-1, -1), (0, -1))  index>192 (N>16) excluded  [14s]
+d=  5 v=((-2, 0), (-1, 0), (0, 0))  index>192 (N>16) excluded  [15s]
+d=  5 v=((-2, 0), (0, -1), (0, 0))  index>192 (N>16) excluded  [16s]
+d=  5 v=((-1, -2), (-1, -2), (-2, -1))  index>192 (N>16) excluded  [15s]
+d=  5 v=((-1, -2), (-1, -2), (-1, 2))  index>192 (N>16) excluded  [15s]
+d=  5 v=((-1, -2), (-1, -1), (-1, -1))  index>192 (N>16) excluded  [14s]
+d=  5 v=((-1, -2), (-1, 0), (-1, 0))  index>192 (N>16) excluded  [14s]
+d=  5 v=((-1, -2), (-1, 0), (0, -1))  index>192 (N>16) excluded  [15s]
+setup fail ((-2, -2), (-2, -1), (-2, -1)) cannot unpack non-iterable NoneType object
+d=  8 v=((-2, -2), (-2, -1), (-1, -2))  index>192 (N>16) excluded  [15s]
+d=  8 v=((-2, -2), (-1, -2), (-2, -1))  index>192 (N>16) excluded  [15s]
+setup fail ((-2, -2), (-1, -2), (-1, -2)) cannot unpack non-iterable NoneType object
+setup fail ((-2, -2), (-1, 0), (-1, 0)) cannot unpack non-iterable NoneType object
+setup fail ((-2, -2), (-1, 0), (0, -1)) cannot unpack non-iterable NoneType object
+setup fail ((-2, -2), (0, -1), (-1, 0)) cannot unpack non-iterable NoneType object
+setup fail ((-2, -2), (0, -1), (0, -1)) cannot unpack non-iterable NoneType object
+d=  8 v=((-2, -1), (-2, -1), (-1, -1))  index>192 (N>16) excluded  [15s]
+d=  8 v=((-2, -1), (-2, 0), (-1, 0))  index>192 (N>16) excluded  [15s]
+d=  8 v=((-2, -1), (-2, 0), (0, -1))  index>192 (N>16) excluded  [15s]
+setup fail ((-2, -1), (-1, -2), (-1, -1)) cannot unpack non-iterable NoneType object
+d=  8 v=((-2, 0), (-1, -2), (-1, 0))  index>192 (N>16) excluded  [15s]
+d=  8 v=((-2, 0), (-1, -2), (0, -1))  index>192 (N>16) excluded  [15s]
+d=  8 v=((-1, -2), (-1, -2), (-1, -1))  index>192 (N>16) excluded  [15s]
+d=  9 v=((-2, -2), (-2, -1), (-2, 0))  index>192 (N>16) excluded  [15s]
+d=  9 v=((-2, -2), (-1, -2), (-2, 0))  index>192 (N>16) excluded  [15s]
+setup fail ((-2, -2), (-1, -1), (-1, 0)) cannot unpack non-iterable NoneType object
+setup fail ((-2, -2), (-1, -1), (0, -1)) cannot unpack non-iterable NoneType object
+d=  9 v=((-2, -2), (-1, 0), (0, 0))  index>192 (N>16) excluded  [15s]
+d=  9 v=((-2, -2), (0, -1), (0, 0))  index>192 (N>16) excluded  [15s]
+d=  9 v=((-2, -1), (-2, -1), (-1, 0))  index>192 (N>16) excluded  [15s]
+d=  9 v=((-2, -1), (-2, -1), (0, -1))  index>192 (N>16) excluded  [16s]
+d=  9 v=((-2, -1), (-2, 0), (0, 0))  index>192 (N>16) excluded  [15s]
+d=  9 v=((-2, -1), (-1, -2), (-1, 0))  index>192 (N>16) excluded  [15s]
+d=  9 v=((-2, -1), (-1, -2), (0, -1))  index>192 (N>16) excluded  [15s]
+d=  9 v=((-2, 0), (-1, -2), (0, 0))  index>192 (N>16) excluded  [15s]
+d=  9 v=((-1, -2), (-1, -2), (-1, 0))  index>192 (N>16) excluded  [15s]
+d=  9 v=((-1, -2), (-1, -2), (0, -1))  index>192 (N>16) excluded  [13s]
+d= 10 v=((-2, -1), (-2, 1), (0, 0))  index>192 (N>16) excluded  [13s]
+d= 10 v=((-2, -1), (-1, -2), (0, 0))  index>192 (N>16) excluded  [13s]
+d= 10 v=((-1, -2), (-1, 2), (0, 0))  index>192 (N>16) excluded  [13s]

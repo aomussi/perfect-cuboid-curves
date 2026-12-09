@@ -1,0 +1,5 @@
+C1 |G2|= 48  |Z(G2)|= 2  z central & nontrivial: True
+C1 K4 mod 2 lies in {1,z}: True  |K4|= 512
+C2 controls flagged (expect True True): True True  controls in K4 (expect False False): False False
+C2 elements of K4 with R1/R2 char. poly mod 4: 0
+C2b elements of K4 fixing the line of e1 mod 4 with normalised det = +-i: 0
